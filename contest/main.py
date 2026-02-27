@@ -23,9 +23,26 @@ def duplicate_encode(text: str) -> str:
         
 
 def is_valid_walk(walk: list) -> bool:
-    """Решение для Задачи 3"""
-    pass
-
+    if len(walk) != 10:
+        return False
+    n = 0
+    w = 0
+    s = 0
+    e = 0
+    for napravlenie in walk:
+        if napravlenie == 'n':
+            n += 1
+        if napravlenie == 's':
+            s += 1
+        if napravlenie == 'w':
+            w += 1
+        if napravlenie == 'e':
+            e += 1
+    if n == s and w == e:
+            return True
+    else:
+            return False
+        
 def move_zeros(lst: list) -> list:
     """Решение для Задачи 4"""
     pass
