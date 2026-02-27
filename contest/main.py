@@ -44,9 +44,24 @@ def is_valid_walk(walk: list) -> bool:
             return False
         
 def move_zeros(lst: list) -> list:
-    """Решение для Задачи 4"""
-    pass
+    result = []
+    nuli = []
+    for num in lst:
+        if num != 0:
+            result.append(num)
+        else:
+            nuli.append(num)
+    return result + nuli
 
 def find_uniq(lst: list):
-    """Решение для Задачи 5"""
-    pass
+    if lst[0] != lst[1] and lst[0] != lst[2]:
+        return lst[0]
+    elif lst[1] != lst[0] and lst[1] != lst[2]:
+        return lst[1]
+    elif lst[2] != lst[0] and lst[2] != lst[1]:
+        return lst[2]
+    
+    povtor = lst[0]
+    for num in lst:
+        if num != povtor:
+            return num
